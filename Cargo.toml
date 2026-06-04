@@ -5,3 +5,4 @@ edition = "2024"
 
 [dependencies]
 x86 = "0.52.0"
+libc = "0.2.186"
